@@ -223,6 +223,45 @@ h3 {
   padding: 76px 0;
 }
 
+.quick-entry-section {
+  padding: 34px 0;
+  background: var(--surface);
+  border-bottom: 1px solid var(--line);
+}
+
+.quick-entry-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.quick-entry {
+  display: grid;
+  gap: 10px;
+  min-height: 170px;
+  padding: 22px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+
+.quick-entry span {
+  color: var(--accent);
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.quick-entry strong {
+  color: var(--primary-strong);
+  font-size: 22px;
+  line-height: 1.3;
+}
+
+.quick-entry p {
+  margin: 0;
+  color: var(--muted);
+}
+
 .section-head {
   max-width: 760px;
   margin-bottom: 30px;
@@ -496,12 +535,117 @@ h3 {
   font-size: 14px;
 }
 
+.two-column {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+.list-panel,
+.notice-box,
+.scenario-card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 24px;
+}
+
+.list-panel h2,
+.notice-box h2 {
+  margin-bottom: 18px;
+  font-size: 26px;
+}
+
+.plain-list {
+  margin: 0;
+  padding-left: 20px;
+  color: var(--muted);
+}
+
+.plain-list li + li {
+  margin-top: 10px;
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+}
+
+.info-grid div {
+  min-height: 96px;
+  padding: 20px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  color: var(--primary-strong);
+  font-weight: 800;
+}
+
+.notice-box p {
+  margin: 0;
+  color: var(--muted);
+}
+
+.notice-box p + p {
+  margin-top: 12px;
+}
+
+.notice-box.warning {
+  background: #fffaf2;
+}
+
+.scenario-list {
+  display: grid;
+  gap: 18px;
+}
+
+.scenario-card {
+  padding: 28px;
+}
+
+.spec-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+  margin: 0;
+}
+
+.spec-list div {
+  padding: 18px;
+  background: #fbfaf7;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+
+.spec-list dt {
+  margin-bottom: 8px;
+  color: var(--primary);
+  font-weight: 800;
+}
+
+.spec-list dd {
+  margin: 0;
+  color: var(--muted);
+}
+
+.compliance-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
 @media (max-width: 940px) {
   .hero-layout,
   .system-map,
   .product-grid,
   .scene-grid,
-  .detail-grid {
+  .detail-grid,
+  .quick-entry-grid,
+  .two-column,
+  .info-grid,
+  .spec-list,
+  .compliance-grid {
     grid-template-columns: 1fr;
   }
 
@@ -548,6 +692,10 @@ h3 {
   .pilot,
   .checklist,
   .detail-card,
+  .quick-entry,
+  .list-panel,
+  .notice-box,
+  .scenario-card,
   .system-core,
   .system-wing {
     padding: 20px;
